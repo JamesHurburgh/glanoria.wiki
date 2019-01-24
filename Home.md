@@ -1,4 +1,4 @@
-Welcome to the [Glanoria](../Glanoria) wiki!
+Welcome to the [Glanoria](./Glanoria) wiki!
 # Introduction
 The adventure begins near the small town of [Gua](../Gua).  Gua's main export is fish due to the large lake to the South and river outlet that runs to the sea to the North, but it also acts as a pass through for the merchants travelling to [Puerbo](../Puerbo) to the East.
 
