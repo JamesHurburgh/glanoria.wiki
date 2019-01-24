@@ -1,6 +1,6 @@
-Welcome to the [Glanoria](./Glanoria) wiki!
+Welcome to the [Glanoria](Glanoria) wiki!
 # Introduction
-The adventure begins near the small town of [Gua](../Gua).  Gua's main export is fish due to the large lake to the South and river outlet that runs to the sea to the North, but it also acts as a pass through for the merchants travelling to [Puerbo](../Puerbo) to the East.
+The adventure begins near the small town of [Gua](Gua).  Gua's main export is fish due to the large lake to the South and river outlet that runs to the sea to the North, but it also acts as a pass through for the merchants travelling to [Puerbo](../Puerbo) to the East.
 
 In the last few weeks however, the merchants from the West Road have reported sighting of more and more orcs near the road.  Merchants have begun travelling in caravans where possible and hiring more on guards, and yet some merchants who were expected never arrived and the Merchants guild has offered a reward for any adventurers that would be willing to discover what has become of these merchants so that they might provide better protection.
 
