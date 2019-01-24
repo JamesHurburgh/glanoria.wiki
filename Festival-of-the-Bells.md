@@ -1,0 +1,1 @@
+The Festival of the Bells is an annual celebration originating in the country of Galla to celebrate the defeat of some long forgotten foe. Each year the Lord or Lady of Galla travels to a different town to preside over the celebrations. 
