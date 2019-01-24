@@ -1,0 +1,1 @@
+Galla is a country in the West of the island continent of [Glanoria](Glanoria). It is a sprawling country spread over the narrow spit of land between the Sea of Galla and the North West Ocean.
